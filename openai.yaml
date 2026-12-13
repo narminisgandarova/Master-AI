@@ -1,0 +1,14 @@
+interface:
+  display_name: Master Coach AI by Asya Rustamli
+  short_description: Kouçinq sualları və müştəri etirazları ilə iş
+  default_prompt: $master-coach-ai-by-asya-rustamli ilə vəziyyətimi araşdırmağa və
+    növbəti addımı seçməyə kömək et.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
